@@ -106,6 +106,12 @@
             >
               🧠 {{ t('記憶科學') }}
             </button>
+            <button 
+              class="btn btn-secondary flags-quick-btn" 
+              @click="startFlags"
+            >
+              🌍 {{ t('世界國旗') }}
+            </button>
           </div>
         </div>
       </aside>
@@ -261,6 +267,12 @@
                    @click="startScience"
                  >
                    🧠 {{ t('記憶科學') }}
+                 </button>
+                 <button 
+                   class="btn btn-secondary flags-quick-btn" 
+                   @click="startFlags"
+                 >
+                   🌍 {{ t('世界國旗') }}
                  </button>
                </div>
             </div>
@@ -897,6 +909,10 @@ const startPalace = () => {
   router.push({ name: 'palace' });
 };
 
+const startFlags = () => {
+  router.push({ name: 'flags' });
+};
+
 const startNumberEncoder = () => {
   activeTab.value = 'encoder';
 };
@@ -1054,6 +1070,14 @@ const startNumberEncoder = () => {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
   gap: 12px;
+}
+
+.flags-quick-btn {
+  grid-column: 1 / -1;
+  border-color: var(--primary-border);
+  background: linear-gradient(135deg, var(--primary-light), rgba(212, 175, 55, 0.14));
+  color: var(--primary);
+  font-weight: 800;
 }
 
 /* Constants Panel Styles */

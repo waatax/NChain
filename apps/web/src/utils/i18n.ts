@@ -316,7 +316,10 @@ export const translations: Record<string, string> = {
   "大腦科學與學習機制": "Khoa học Não bộ & Cơ chế Học tập",
   "探索記憶宮殿": "Khám phá Cung điện Trí nhớ",
   "記憶定樁與關鍵字百科": "Bách khoa Chốt ghi nhớ & Từ khóa",
-  "精熟 00–100 數字鎖鏈、人體定位樁與形象樁，建立隨取隨用的超強心像索引庫": "Thành thạo chuỗi số 00-100, chốt cơ thể & chốt hình ảnh để xây dựng kho chỉ mục hình ảnh siêu mạnh."
+  "精熟 00–100 數字鎖鏈、人體定位樁與形象樁，建立隨取隨用的超強心像索引庫": "Thành thạo chuỗi số 00-100, chốt cơ thể & chốt hình ảnh để xây dựng kho chỉ mục hình ảnh siêu mạnh.",
+  "世界國旗": "Quốc kỳ Thế giới",
+  "國旗": "Quốc kỳ",
+  "世界各國國旗 學習與記憶訓練": "Học & Ghi nhớ Quốc kỳ Thế giới"
 };
 
 export function useI18n() {

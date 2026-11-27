@@ -60,6 +60,9 @@
           <router-link to="/palace" class="desktop-nav-item" @click="handleNavTap">
             <span>🏰</span> {{ t('記憶宮殿') }}
           </router-link>
+          <router-link to="/flags" class="desktop-nav-item" @click="handleNavTap">
+            <span>🌍</span> {{ t('世界國旗') }}
+          </router-link>
           <router-link to="/science" class="desktop-nav-item" @click="handleNavTap">
             <span>🧠</span> {{ t('記憶科學') }}
           </router-link>
@@ -139,6 +142,10 @@
       <router-link to="/palace" class="nav-item" @click="handleNavTap">
         <span class="nav-icon">🏰</span>
         <span>{{ t('宮殿') }}</span>
+      </router-link>
+      <router-link to="/flags" class="nav-item" @click="handleNavTap">
+        <span class="nav-icon">🌍</span>
+        <span>{{ t('國旗') }}</span>
       </router-link>
       <router-link to="/science" class="nav-item" @click="handleNavTap">
         <span class="nav-icon">🧠</span>
@@ -354,20 +361,23 @@ const cycleFontSize = () => {
 .duo-header-stats {
   display: flex;
   align-items: center;
-  gap: 8px;
-  margin-right: 8px;
+  gap: 6px;
+  margin-right: 4px;
+  flex-shrink: 0;
 }
 
 .duo-stat-chip {
-  display: flex;
+  display: inline-flex;
   align-items: center;
   gap: 4px;
   padding: 4px 8px;
   border-radius: 999px;
-  font-size: 0.8rem;
+  font-size: 0.78rem;
   font-weight: 800;
   border: 1px solid var(--border-color);
   background: var(--bg-secondary);
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .duo-stat-chip.streak {
@@ -390,12 +400,13 @@ const cycleFontSize = () => {
 
 @media (max-width: 600px) {
   .duo-header-stats {
-    gap: 4px;
-    margin-right: 4px;
+    gap: 3px;
+    margin-right: 2px;
   }
   .duo-stat-chip {
-    padding: 3px 6px;
-    font-size: 0.72rem;
+    padding: 2px 5px;
+    font-size: 0.68rem;
+    gap: 2px;
   }
 }
 

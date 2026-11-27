@@ -34,7 +34,7 @@
   --bg-secondary: #EEF2F6;
   --bg-card: #FFFFFF;
   --bg-card-hover: #FCFDFF;
-  --bg-glass: rgba(255, 255, 255, 0.88);
+  --bg-glass: rgba(255, 255, 255, 0.96);
   
   /* Typography Colors: 墨色 (Sumi Ink Hierarchy) */
   --text-primary: #1C232B;
@@ -144,7 +144,7 @@ html.dark {
   --bg-secondary: #161B22;
   --bg-card: #1C2128;
   --bg-card-hover: #22272E;
-  --bg-glass: rgba(28, 33, 40, 0.88);
+  --bg-glass: rgba(28, 33, 40, 0.96);
   
   --text-primary: #F0F6FC;
   --text-secondary: #9AA8BA;
@@ -312,6 +312,8 @@ a:hover {
   align-items: center;
   gap: 10px;
   cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .brand-crest {
@@ -326,6 +328,7 @@ a:hover {
   font-size: 1.15rem;
   box-shadow: 0 4px 12px var(--primary-glow);
   transition: transform var(--transition-spring);
+  flex-shrink: 0;
 }
 .brand-wrapper:hover .brand-crest {
   transform: rotate(10deg) scale(1.08);
@@ -333,7 +336,7 @@ a:hover {
 
 .app-title {
   font-family: var(--font-family-display);
-  font-size: 1.22rem;
+  font-size: 1.18rem;
   font-weight: 900;
   letter-spacing: -0.03em;
   background: linear-gradient(135deg, var(--primary), var(--text-primary));
@@ -342,6 +345,7 @@ a:hover {
   display: flex;
   align-items: center;
   gap: 6px;
+  white-space: nowrap;
 }
 
 .brand-kanji-sub {
@@ -351,6 +355,13 @@ a:hover {
   letter-spacing: 0.1em;
   color: var(--text-muted);
   -webkit-text-fill-color: var(--text-muted);
+  white-space: nowrap;
+}
+
+@media (max-width: 1380px) {
+  .brand-kanji-sub {
+    display: none;
+  }
 }
 
 /* Header Action Buttons */
@@ -390,21 +401,24 @@ a:hover {
 .desktop-nav {
   display: none;
   align-items: center;
-  gap: 8px;
-  margin-right: 16px;
+  gap: 4px;
+  margin-right: 10px;
+  flex-shrink: 0;
 }
 
 .desktop-nav-item {
   color: var(--text-secondary);
   font-weight: 700;
-  font-size: 0.92rem;
-  padding: 8px 14px;
+  font-size: 0.86rem;
+  padding: 7px 11px;
   border-radius: var(--border-radius-pill);
   transition: all var(--transition-fast);
-  display: flex;
+  display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 5px;
   position: relative;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .desktop-nav-item:hover {
@@ -807,26 +821,29 @@ a:hover {
     border-radius: var(--border-radius-sm);
   }
   .app-header {
-    padding: 10px 12px;
+    padding: 8px 10px;
+    gap: 6px;
   }
   .brand-crest {
-    width: 30px;
-    height: 30px;
-    font-size: 1rem;
+    width: 28px;
+    height: 28px;
+    font-size: 0.95rem;
   }
   .app-title {
-    font-size: 1.05rem;
+    font-size: 0.96rem;
   }
   .brand-kanji-sub {
     display: none;
   }
   .header-actions {
-    gap: 5px;
+    gap: 4px;
+    min-width: 0;
   }
   .icon-btn {
-    width: 34px;
-    height: 34px;
-    font-size: 0.9rem;
+    width: 30px;
+    height: 30px;
+    font-size: 0.84rem;
+    flex-shrink: 0;
   }
   .bottom-nav {
     height: 64px;
@@ -837,6 +854,24 @@ a:hover {
   }
   .nav-icon {
     font-size: 1.25rem;
+  }
+}
+
+@media (max-width: 440px) {
+  .brand-wrapper {
+    gap: 5px;
+  }
+  .app-title {
+    font-size: 0.88rem;
+  }
+  .icon-btn {
+    width: 27px;
+    height: 27px;
+    font-size: 0.78rem;
+    border-radius: 7px;
+  }
+  .header-actions {
+    gap: 3px;
   }
 }
 
