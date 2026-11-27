@@ -42,7 +42,7 @@ describe('World Flags 197-Country Dataset & Assets Integrity', () => {
       expect(c.medianAge).not.toBeNull();
 
       // Verify local SVG flag file exists and is non-empty
-      const svgPath = path.join(PUBLIC_DIR, 'flags', `${c.code.toLowerCase()}.svg`);
+      const svgPath = path.join(PUBLIC_DIR, 'assets', 'flags', `${c.code.toLowerCase()}.svg`);
       expect(fs.existsSync(svgPath)).toBe(true);
       expect(fs.statSync(svgPath).size).toBeGreaterThan(80);
     }

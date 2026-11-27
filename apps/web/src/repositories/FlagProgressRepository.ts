@@ -118,7 +118,7 @@ export class FlagRepository {
 
   public getFlagUrl(code: string): string {
     const base = (import.meta.env.BASE_URL || '/').replace(/\/?$/, '/');
-    return `${base}flags/${code.toLowerCase()}.svg`;
+    return `${base}assets/flags/${code.toLowerCase()}.svg`;
   }
 
   // --- Progress & Leitner SRS ---

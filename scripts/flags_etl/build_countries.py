@@ -10,7 +10,7 @@ from zh_tw_catalog_part1 import CATALOG_PART1
 from zh_tw_catalog_part2 import CATALOG_PART2
 
 CACHE_DIR = r"C:\Users\User\.gemini\antigravity\brain\4d20092e-8a22-4e3f-8544-e8bac5a102e2\scratch\flags_cache"
-FLAGS_DIR = r"c:\Users\User\OneDrive\文件\Antigravity\NChain\apps\web\public\flags"
+FLAGS_DIR = r"c:\Users\User\OneDrive\文件\Antigravity\NChain\apps\web\public\assets\flags"
 OUT_COUNTRIES = r"c:\Users\User\OneDrive\文件\Antigravity\NChain\apps\web\public\data\countries.json"
 
 CATALOG = {**CATALOG_PART1, **CATALOG_PART2}
